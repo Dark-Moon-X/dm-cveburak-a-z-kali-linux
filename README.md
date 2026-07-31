@@ -229,6 +229,9 @@ içerir.
 
 ---
 
+  # Otonom AI Sızma Testi
+  Otonom_Yapay_Zeka_Sizma_Testi:
+    - Dark-Moon  # GPL-3.0, kendi sunucunda çalışan AI destekli pentest platformu - github.com/ASCIT31/Dark-Moon
 # 💼 Gerçek Dünya Teknolojileri
 
 Bu rehberde anlatılan konular aşağıdaki araç ve teknolojilerle ilişkilendirilmiştir:
